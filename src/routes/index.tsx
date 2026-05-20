@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 // Import das imagens
-import logoImg from "@/assets/logo.png"; // <-- Certifique-se que essa imagem existe na pasta assets
+import logoImg from "@/assets/logo.svg"; // <-- Certifique-se que essa imagem existe na pasta assets
 import heroImg from "@/assets/hero-jiujitsu.jpg";
 import coach1 from "@/assets/coach-1.jpg";
 import coach2 from "@/assets/coach-2.jpg";
@@ -35,7 +35,7 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "SportsActivityLocation",
           name: "Living Art Jiu-Jitsu",
-          image: "https://seusite.com.br/logo.png", // Altere quando colocar no ar
+          image: "https://seusite.com.br/logo.svg", // Altere quando colocar no ar
           description: "Academia premium de Jiu-Jitsu em Joinville/SC.",
           telephone: "+5547996707146",
           address: {
