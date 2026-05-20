@@ -9,6 +9,7 @@ import {
 } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
+import logoUrl from "../assets/logo.svg?url";
 
 function NotFoundComponent() {
   return (
@@ -80,9 +81,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Living Art Jiu-Jitsu" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "theme-color", content: "#000000" },
+      { name: "theme-color", content: "#ffffff" },
     ],
     links: [
+      {
+        rel: "icon",
+        type: "image/svg+xml",
+        href: logoUrl,
+      },
       {
         rel: "stylesheet",
         href: appCss,
@@ -110,7 +116,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="pt-BR">
       <head>
         <HeadContent />
       </head>
